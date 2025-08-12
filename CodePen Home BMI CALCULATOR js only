@@ -1,0 +1,14 @@
+let height= prompt("Enter your height(m)")
+let weight= prompt("Enter your weight(Kg)")
+let BMI= weight/(height*height)
+let round = BMI.toFixed(2)
+
+if(round<18.50){ 
+  alert("Your BMI is "+round+"( Underweight )")
+} else if(round>=18.50 && round<=24.90){
+alert("Your BMI is "+round+" (normal weight )")
+} else if(round>=25 && round<=29.90){
+alert("Your BMI is "+round+"( Overweight )")
+} else {
+alert("Your BMI is "+round+"(Obese)")
+}
